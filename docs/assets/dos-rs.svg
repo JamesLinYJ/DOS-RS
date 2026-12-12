@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-labelledby="title">
+  <title id="title">DOS-RS · 第四终端的 A 盘提示符</title>
+  <rect x="6" y="19" width="180" height="154" rx="18" fill="#242739"/>
+  <rect x="11" y="24" width="170" height="143" rx="13" fill="#a59e94"/>
+  <rect x="11" y="24" width="170" height="137" rx="13" fill="#e7e2d5"/>
+  <rect x="22" y="35" width="148" height="101" rx="11" fill="#fffbee"/>
+  <rect x="22" y="34" width="148" height="100" rx="11" fill="#777483"/>
+  <rect x="26" y="38" width="140" height="96" rx="8" fill="#151937"/>
+  <rect x="30" y="42" width="132" height="88" rx="5" fill="#1519a8"/>
+  <g fill="#ffef78">
+    <path d="M42 101V71h6v-6h12v6h6v30h-6V89H48v12zm6-18h12V71H48z" fill-rule="evenodd"/>
+    <path d="M72 77h6v6h-6zm0 18h6v6h-6zM84 65h6v12h-6zm6 12h6v12h-6zm6 12h6v12h-6z"/>
+    <path d="M108 68h6v6h-6zm6 6h6v6h-6zm6 6h6v6h-6zm-6 6h6v6h-6zm-6 6h6v6h-6z"/>
+  </g>
+  <path fill="#ffb438" d="M132 65h18v36h-18z"/>
+  <path fill="#817e79" d="M25 144h22v7H25zm27 0h22v7H52zm27 0h22v7H79z"/>
+  <rect x="106" y="143" width="24" height="9" rx="2" fill="#242739"/>
+  <path fill="#ffb438" d="M109 145h18v5h-18z"/>
+  <circle cx="160" cy="147" r="5" fill="#46465a"/>
+</svg>
